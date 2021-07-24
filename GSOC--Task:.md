@@ -8,5 +8,5 @@
 * For visualization go to the **Manager** Tab, and choose the layer you want to visualize.
 
 
-
-
+***
+## HOW TO CREATE A SERVICE:
