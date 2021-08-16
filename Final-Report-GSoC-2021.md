@@ -1,4 +1,4 @@
-# Adding Augmented Reality (AR) support to the MapMint4ME Android Application
+# Implement 3D scene visualization support using Cesium and integrate with MapMint
 
 <p align="left">
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/mapmint.webp" width="80" height="80" >
@@ -10,29 +10,35 @@
 
 ## Google Summer of Code 2019
 
-* Author   - [Aditya Chondke](https://wiki.osgeo.org/wiki/User:Aditya_Chondke)
+* Author   - [Aniket Giri](https://wiki.osgeo.org/wiki/User:AniketGiri)
 * Mentor 1 - [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay)
-* Mentor 2 - [Rajat Shinde](http://bighome.iitb.ac.in/~rajatshinde)
+* Mentor 2 - [Rajat Shinde](https://wiki.osgeo.org/wiki/User:Djay)
+* Mentor 3 - [Venkatesh Raghavan](https://wiki.osgeo.org/wiki/User:Venka)
+* Mentor 4 - [Sittichai choosumrong](https://wiki.osgeo.org/wiki/Sittichai_choosumrong)
+* Mentor 5 - [Samuel Souk aloun]()
 * Organization - [OSGeo](http://www.osgeo.org/), [MapMint](http://mapmint.com/)
 * Developer Community - [The ZOO Project](http://www.zoo-project.org/)
 
 ### Abstract 
-MapMint is a geographic information system (GIS) software on the Internet which facilitate the deployment of spatial data infrastructures (SDI). The SDI provides a basis for spatial data discovery, evaluation, and application for users. For this specific project, SDI consists of two parts tools MapMint web application and the MapMint4ME android application and data, which includes GPS location, uploaded images and files. MapMint centralizes the process thus simplifying various GIS and WebGIS functionality. Different functionality provided by the application based on user rights are :
-* **Importing and storing vector and raster GIS data:**  Vector data are a representation of real-world data using points, lines and polygons. This representation makes it easier to query and create a topographic relationship between objects in the image. Raster data consist of a matrix of cells (or pixels) where each cell value represent information.
-* **Support for querying and publishing geographic data using  WFS, WMS and WMTS standards:**  The [Open Geospatial Consortium](http://www.opengeospatial.org/ogc) (OGC) [Web Feature Service](http://www.opengeospatial.org/standards/wfs) (WFS) interface standard provides an interface allowing a request for geospatial features across the web using platform-independent calls. [Web Map Service](http://www.opengeospatial.org/standards/wms) (WMS) is also a standard protocol developed by OGC for serving georeferenced map over the internet. [Web Map Tile Service](http://www.opengeospatial.org/standards/wmts) (WMTS) shows pre-rendered or run-time computed georeferenced map tiles over the internet example google maps
-* **Support for composing and storing maps:**  The application allows the user to compose and store maps as the project (map files), configure and generate mapping applications and run the cartographic portal along with viewing and sharing maps
+MapMint is a geographic information system (GIS) software on the Internet that facilitates the deployment of spatial data infrastructures (SDI). MapMint is for individuals and organizations wishing to manage and optimize SDI establishment and deployment of dynamic mapping applications. The application centralizes and simplifies a number of GIS and WebGIS functionality. SDI comprises the geographic data, metadata, tools (MapMint web software), and data (in the form of images, location) recorded by the users. All these components are connected interactively to use spatial data efficiently and flexibly. MapMint integrates multiple software in a complete and consistent web mapping platform, thus supporting users to build their maps and web applications. These web services are built on top of the ZOO-Project. Different functionality provided by the application based on user rights are :
+* **Importing and storing vector and raster GIS data:**  Vector data are a representation of real-world data using points, lines, and polygons. This representation makes it easier to query and create a topographic relationship between objects in the image. Raster data consist of a matrix of cells (or pixels) where each cell value represents information.
+* **Support for querying and publishing geographic data using  WFS, WMS, and WMTS standards:** 
+The [Open Geospatial Consortium](http://www.opengeospatial.org/ogc) (OGC) [Web Feature Service](http://www.opengeospatial.org/standards/wfs) (WFS) interface standard provides an interface allowing a request for geospatial features across the web using platform-independent calls. [Web Map Service](http://www.opengeospatial.org/standards/wms) (WMS) is also a standard protocol developed by OGC for serving georeferenced maps over the internet. [Web Map Tile Service](http://www.opengeospatial.org/standards/wmts) (WMTS) shows pre-rendered or run-time computed georeferenced map tiles over the internet example google maps
+* **Support for composing and storing maps:**
+The application allows the user to compose and store maps as the project (map files), configure and generate mapping applications, and run the cartographic portal along with viewing and sharing maps
 
 
-MapMint4ME is an android application for MapMint web service. The android application is built on top of [ZOO-Project](http://zoo-project.org/). ZOO-Project is an open WPS platform. ZOO-Project acts as SDI for the android application and gives user convenience to built their map and application using MapServer and GDAL. The android application MapMint4ME is built on MapMint, so the structure of the data storage and processing is the same, and thus, it is essential to understand the architecture of MapMint.
+MapMint is a complete web mapping platform and has support for several features. ZOO-Project is an open WPS platform that supports MapMint to run applications by acting as SDI for MapMint. MapMint also makes use of MapServer to add capabilities to an application like Web Map Service (WMS) for visualization of map tiles, Web Feature Service (WFS) to generate vector data and make it platform-independent, and Web Coverage Service (WCS) for accessing image data.
 
 
 ### Motivation: 
-The project focuses on **Adding Augmented Reality (AR) support to MapMint4ME Android Application**. The motivation for the project was to improve field data collection. The Augmented reality features allow the user to store more detailed information with support to draw in 3-D space, measure distances and drop markers for feature reference in realtime for better sharing and collection of features about a location.
+The project focuses on **Implement 3D scene visualization support using Potree and integrate with MapMint**. The motivation for the project was to allow viewing data in three dimensions that give users a new persprective. since 3D viewing can provide insights that would not be readily possible from the same data's georeferenced map. For example, instead of inferring a valley's presence from the configuration of contour lines, users can see the valley and perceive the difference in height between the valley floor and a ridge.
 
 
-### MapMint4ME before GSoC 2019:
 
-MapMint4ME is an android application with the capability to record data on the field to take photos, record their position, and view their current location on a map based on the configuration settings of their MapMint server. When the user returns to a place with access to the internet, the recorded data can be uploaded back to the MapMint server. MapMint4ME is also able to store media files and able to receive data directly from sensors. 
+### MapMint before GSoC 2019:
+
+MapMint was MapMint4ME is an android application with the capability to record data on the field to take photos, record their position, and view their current location on a map based on the configuration settings of their MapMint server. When the user returns to a place with access to the internet, the recorded data can be uploaded back to the MapMint server. MapMint4ME is also able to store media files and able to receive data directly from sensors. 
 
 
 <p align="center">
