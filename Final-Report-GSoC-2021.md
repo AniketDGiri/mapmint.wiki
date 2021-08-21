@@ -82,10 +82,7 @@ A tutorial on the working of the Visualizing 3D data
 ### Repositories worked on:
 #### [ZOO-Project Repository](https://github.com/AniketDGiri/ZOO-Project)
 #### [MapMint Repository](https://github.com/AniketDGiri/mapmint/tree/gsoc_1)
-### Other repositories
 
 
-### Other Important Links:
-
-#### [GitHub Wiki page](https://github.com/AdityaChondke/MapMint4ME/wik)
-#### [Google Drive Folder with Videos & APK](https://drive.google.com/open?id=1Y0-mqf3mnpkvpKMNgYJbLYszM6_mas4Z)
+#### [GitHub Wiki page](https://github.com/AniketDGiri/mapmint/wiki/)
+#### [Google Drive Folder with Videos](https://drive.google.com/file/d/14d0ZT3ihec9gFu7Tg5I2Pfsx8J6eH3HY/view?usp=sharing)
