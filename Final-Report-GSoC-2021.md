@@ -78,11 +78,8 @@ A tutorial on the working of the Visualizing 3D data
 [ZOO-Project](https://github.com/mapmint/mapmint)
 
 ### Link to Project's OSGeo Wiki-page: [Wiki-Page Link](https://wiki.osgeo.org/wiki/Implement_3D_scene_visualization_support_using_Potree_and_integrate_with_MapMint)
-
 ### Repositories worked on:
 #### [ZOO-Project Repository](https://github.com/AniketDGiri/ZOO-Project)
 #### [MapMint Repository](https://github.com/AniketDGiri/mapmint/tree/gsoc_1)
-
-
 #### [GitHub Wiki page](https://github.com/AniketDGiri/mapmint/wiki/)
 #### [Google Drive Folder with Videos](https://drive.google.com/file/d/14d0ZT3ihec9gFu7Tg5I2Pfsx8J6eH3HY/view?usp=sharing)
