@@ -62,9 +62,9 @@ MapMint can process the georeferenced image, but no feature is provided to the u
 
 * **Added volumes to the Docker container:** Appended the required volumes to the zookernel container present in the docker-compose.yml file [Volumes added](https://gist.github.com/AniketDGiri/8c397a1877f31d7eb4368c1be8a5c0cc)
 
-* **Repository created:** I have added the changes to the forked repository created for below
+* **Repository created:** I have added the changes to the forked repository created for below:
     * _**ZOO-Project Forked Repository:**_ [see here](https://github.com/AniketDGiri/ZOO-Project)
-    * _**MapMint Forked Repository:**_ Created a new branch to push the changes.[see here](https://github.com/AniketDGiri/mapmint/tree/gsoc_1)
+    * _**MapMint Forked Repository:**_ Created a new branch to push the changes. [see here](https://github.com/AniketDGiri/mapmint/tree/gsoc_1)
 ### Future Opportunities: 
 
 There are endless possibilities for what we can do with visualizing the 3D data. Adding more support based on the requirements can improve the task of user interaction with the 3D Data.  Presently, I have implemented the visualization support, but functionalities such as styling and Filtering 3D Tiles will allow users to highlight essential features from their dataset, provide a better perspective, and understand the data better.
