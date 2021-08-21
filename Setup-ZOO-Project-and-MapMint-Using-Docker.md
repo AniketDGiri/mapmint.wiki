@@ -8,15 +8,15 @@
 
 ## Get ZOO-Project & MapMint:
 - [x] Follow the steps below:
-  1. Open your `terminal/command prompt or also using git bash terminal`, Clone ZOO-Project, and MapMint repository, using the below commands:
+  1. Open your `terminal/command prompt or git bash terminal`, Clone ZOO-Project, and MapMint repository, using the below commands:
      ```
         git clone https://github.com/ZOO-Project/ZOO-Project.git
         cd ZOO-Project
       ```
-  2. Modify the existing `docker-compose.yml` present in the ZOO-Project directory by this:
+  2. Modify the existing `docker-compose.yml` present in the **ZOO-Project directory** by this:
  [Modified docker-compose.yml](https://gist.github.com/ayoubft/9837882838fe2870110ef70254f71de5)
 
-  3. Modify the existing `main.cfg1 present in the ZOO-Project/docker directory by this:
+  3. Modify the existing `main.cfg1 present in the **ZOO-Project/docker directory** by this:
  [Modified main.cfg](https://gist.github.com/ayoubft/9837882838fe2870110ef70254f71de5)
 
 ## Build Docker Image:
