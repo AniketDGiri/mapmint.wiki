@@ -47,12 +47,12 @@ MapMint can process the georeferenced image, but no feature is provided to the u
 ### Updates in MapMint during GSoC 2021:
 
 * **Ways to setup MapMint, locally on the system:** Created documentation (with changes) that provides installation and configuration steps required to set up MapMint on the system. It will be helpful for future contributors who want to contribute to the MapMint application and helping them set up the environment.
-    * **Installing MapMint on the OSGeoLive 12.0 VM**
-    * **Setup MapMint and ZOO-Project using Docker**
+    * **Installing MapMint on the OSGeoLive 12.0 VM** [see here]
+    * **Setup MapMint and ZOO-Project using Docker** [see here](https://github.com/AniketDGiri/mapmint/wiki/Setup-ZOO-Project-and-MapMint-Using-Docker)
 * **Code-base Understanding:** Created documentation from the understanding of the code.
 * **Integrating with MapMint:** Implemented a tab in the existing MapMint UI, allowing end-users to visualize the 3D Data. Also, Documented the changes required to add a tab to the existing MapMint UI.
 
-* **Created UI Page:** Designed and developed UI page for visualizing the 3D data by creating a template file visualize_bs using Cheetah Templating system, HTML, CSS, JS. 
+* **Created UI Page:** Designed and developed UI page for visualizing the 3D data by creating a template file visualize_bs using [Cheetah Templating system](https://pythonhosted.org/Cheetah/), [HTML](https://www.w3schools.com/html/), [CSS](https://www.w3schools.com/css/), [JS](https://www.w3schools.com/js/). 
 
 * **Changes in default.conf file:** Earlier apache server was not configured for running the python files, made necessary changes in the apache configuration file (default. conf) present in the docker folder and added it as a volume to reflect the changes in the apache configuration file.
 
