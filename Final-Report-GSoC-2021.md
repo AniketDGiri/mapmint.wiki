@@ -69,9 +69,12 @@ There are endless possibilities for what we can do with visualizing the 3D data.
 ### Working and Example: 
 A tutorial on the working of the Visualizing 3D data
 
-### Link to Repository: [Mapmint4ME](https://github.com/AdityaChondke/MapMint4ME)
+### Link to Repository: 
+[MapMint](https://github.com/mapmint/mapmint)
+<br>
+[ZOO-Project](https://github.com/mapmint/mapmint)
 
-### Link to Project's OSGeo Wiki-page: [Wiki-Page Link](https://wiki.osgeo.org/wiki/GSoC_2019_Adding_Augmented_Reality_(AR)_support_to_the_MapMint4ME_Android_Application)
+### Link to Project's OSGeo Wiki-page: [Wiki-Page Link](https://wiki.osgeo.org/wiki/Implement_3D_scene_visualization_support_using_Potree_and_integrate_with_MapMint)
 
 ### Repositories worked on:
 #### [Final Repository](https://github.com/AdityaChondke/MapMint4ME)
