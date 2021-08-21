@@ -8,7 +8,7 @@
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/ruler.png" width="75" height="75">
 </p>
 
-## Google Summer of Code 2019
+## Google Summer of Code 2021
 
 * Author   - [Aniket Giri](https://wiki.osgeo.org/wiki/User:AniketGiri)
 * Mentor 1 - [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay)
@@ -20,7 +20,7 @@
 * Developer Community - [The ZOO Project](http://www.zoo-project.org/)
 
 ### Abstract 
-MapMint is a geographic information system (GIS) software on the Internet that facilitates the deployment of spatial data infrastructures (SDI). MapMint is for individuals and organizations wishing to manage and optimize SDI establishment and deployment of dynamic mapping applications. The application centralizes and simplifies a number of GIS and WebGIS functionality. SDI comprises the geographic data, metadata, tools (MapMint web software), and data (in the form of images, location) recorded by the users. All these components are connected interactively to use spatial data efficiently and flexibly. MapMint integrates multiple software in a complete and consistent web mapping platform, thus supporting users to build their maps and web applications. These web services are built on top of the ZOO-Project. Different functionality provided by the application based on user rights are :
+MapMint is a geographic information system (GIS) software on the Internet that facilitates spatial data infrastructures (SDI) deployment. MapMint is for individuals and organizations wishing to manage and optimize SDI establishment and deployment of dynamic mapping applications. The application centralizes and simplifies a number of GIS and WebGIS functionality. SDI comprises the geographic data, metadata, tools (MapMint web software), and data (in the form of images, location) recorded by the users. All these components are connected interactively to use spatial data efficiently and flexibly. MapMint integrates multiple software in a complete and consistent web mapping platform, thus supporting users to build their maps and web applications. These web services are built on top of the ZOO-Project. Different functionality provided by the application based on user rights are :
 * **Importing and storing vector and raster GIS data:**  Vector data are a representation of real-world data using points, lines, and polygons. This representation makes it easier to query and create a topographic relationship between objects in the image. Raster data consist of a matrix of cells (or pixels) where each cell value represents information.
 * **Support for querying and publishing geographic data using  WFS, WMS, and WMTS standards:** 
 The [Open Geospatial Consortium](http://www.opengeospatial.org/ogc) (OGC) [Web Feature Service](http://www.opengeospatial.org/standards/wfs) (WFS) interface standard provides an interface allowing a request for geospatial features across the web using platform-independent calls. [Web Map Service](http://www.opengeospatial.org/standards/wms) (WMS) is also a standard protocol developed by OGC for serving georeferenced maps over the internet. [Web Map Tile Service](http://www.opengeospatial.org/standards/wmts) (WMTS) shows pre-rendered or run-time computed georeferenced map tiles over the internet example google maps
@@ -28,44 +28,46 @@ The [Open Geospatial Consortium](http://www.opengeospatial.org/ogc) (OGC) [Web F
 The application allows the user to compose and store maps as the project (map files), configure and generate mapping applications, and run the cartographic portal along with viewing and sharing maps
 
 
-MapMint is a complete web mapping platform and has support for several features. ZOO-Project is an open WPS platform that supports MapMint to run applications by acting as SDI for MapMint. MapMint also makes use of MapServer to add capabilities to an application like Web Map Service (WMS) for visualization of map tiles, Web Feature Service (WFS) to generate vector data and make it platform-independent, and Web Coverage Service (WCS) for accessing image data.
-
-
 ### Motivation: 
 The project focuses on **Implement 3D scene visualization support using Potree and integrate with MapMint**. The motivation for the project was to allow viewing data in three dimensions that give users a new persprective. since 3D viewing can provide insights that would not be readily possible from the same data's georeferenced map. For example, instead of inferring a valley's presence from the configuration of contour lines, users can see the valley and perceive the difference in height between the valley floor and a ridge.
 
 
 
-### MapMint before GSoC 2019:
+### MapMint before GSoC 2021:
 
-MapMint was MapMint4ME is an android application with the capability to record data on the field to take photos, record their position, and view their current location on a map based on the configuration settings of their MapMint server. When the user returns to a place with access to the internet, the recorded data can be uploaded back to the MapMint server. MapMint4ME is also able to store media files and able to receive data directly from sensors. 
+MapMint is a complete web mapping platform and has support for several features. ZOO-Project is an open WPS platform that supports MapMint to run applications by acting as SDI for MapMint. MapMint also makes use of MapServer to add capabilities to an application like Web Map Service (WMS) for visualization of map tiles, Web Feature Service (WFS) to generate vector data and make it platform-independent, and Web Coverage Service (WCS) for accessing image data. 
 
-
+An overview of the architecture of MapMint is presented below
 <p align="center">
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/mapmint-arch.png" width="600" height="400" >
 </p>
+MapMint can process the georeferenced image, but no feature is provided to the user for viewing the data in three dimensions, which provides the user a new way of analyzing the data.
 
 
-### Updates in MapMint4ME during GSoC 2019:
+### Updates in MapMint during GSoC 2021:
 
-Augmented Reality support is added to the MapMint4ME along with the above-mentioned features. Under Augmented Reality stream mainly three different features were added to the MapMint4ME using [Google ARCore](https://developers.google.com/ar/discover/). The added features are as follows:
+* **Ways to setup MapMint, locally on the system:** Created documentation (with changes) that provides installation and configuration steps required to set up MapMint on the system. It will be helpful for future contributors who want to contribute to the MapMint application and helping them set up the environment.
+    * **Installing MapMint on the OSGeoLive 12.0 VM**
+    * **Setup MapMint and ZOO-Project using Docker**
+* **Code-base Understanding:** Created documentation from the understanding of the code.
+* **Integrating with MapMint:** Implemented a tab in the existing MapMint UI, allowing end-users to visualize the 3D Data. Also, Documented the changes required to add a tab to the existing MapMint UI.
 
-<p align="center">
-<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/comb.jpg" width="900" height="600" >
-</p>
+* **Created UI Page:** Designed and developed UI page for visualizing the 3D data by creating a template file visualize_bs using Cheetah Templating system, HTML, CSS, JS. 
 
-* **Cloud Anchor:** [Cloud Anchors](https://codelabs.developers.google.com/codelabs/arcore-cloud-anchors/#0) gives you the ability to create AR apps that share a common frame-of-reference, enabling multiple users to place virtual content in the same real-world location. A fundamental concept in ARCore is that of an Anchor, which describes a fixed position in the real world. The value of an Anchor's pose is automatically adjusted by ARCore as its motion tracking improves over time. Cloud Anchors are Anchors that are hosted in the cloud and can be resolved by multiple users to establish a common frame of reference across users and their devices. To share Cloud Anchor Id's among different user [Google Firebase](https://firebase.google.com/docs/android/setup) is used.
+* **Changes in default.conf file:** Earlier apache server was not configured for running the python files, made necessary changes in the apache configuration file (default. conf) present in the docker folder and added it as a volume to reflect the changes in the apache configuration file.
 
-* **AR Draw:** [AR Drawing](https://experiments.withgoogle.com/arcore-drawing) allows the user to draw white lines in 3d space. It was initially made as a quick experiment of how to combine ARCore with openFrameworks but was expanded with native implementation in Java. It mainly has the functionality of detecting the 3d plane the user is drawing. For lines, there are three settings line width, smoothness and distance scale.
+* **Upload Script:** Created a python script for uploading the 3D data that will get triggered from the UI design.
 
-* **AR Scale:** Add functionality of measuring distance in realtime using an Augmented Reality ruler. The feature added can measure distance in horizontal along the plane detected or perpendicular to the surface detected. The distance measure is displayed in realtime. It also has the functionality to measure multiple distances in random directions by adding various drop points in the path of measurement.
+* **Visualization script:** Created a visualization script using an open-source Javascript engine called CesiumJS API, providing a CesiumJS client for visualizing the 3D data on the web.
+
+* **Added volumes to the Docker container:** Appended the required volumes to the zookernel container present in the docker-compose.yml file
 
 ### Future Opportunities: 
 
-There are endless possibilities what we can do with [Augmented Reality](https://experiments.withgoogle.com/collection/ar). Adding more Augmented Reality support based on requirements can improve field data collection surely. Some of the updates that could be on AR Drawing as presently it cannot be shared between devices. Presently all three added features work separately we could find a way to combine all three together for better field data acquisition.
+There are endless possibilities for what we can do with visualizing the 3D data. Adding more support based on the requirements can improve the task of user interaction with the 3D Data.  Presently, I have implemented the visualization support, but functionalities such as styling and Filtering 3D Tiles will allow users to highlight essential features from their dataset, provide a better perspective, and understand the data better.
 
 ### Working and Example: 
-A tutorial on how to use added functionalities and detailed stepwise working of the background of the MapMint4ME can be seen in the following link. [Example](https://github.com/AdityaChondke/MapMint4ME/wiki/Example-of-AR-support-on-MapMint4ME)
+A tutorial on the working of the Visualizing 3D data
 
 ### Link to Repository: [Mapmint4ME](https://github.com/AdityaChondke/MapMint4ME)
 
