@@ -49,7 +49,7 @@ MapMint can process the georeferenced image, but no feature is provided to the u
 * **Ways to setup MapMint, locally on the system:** Created documentation (with changes) that provides installation and configuration steps required to set up MapMint on the system. It will be helpful for future contributors who want to contribute to the MapMint application and helping them set up the environment.
     * **Installing MapMint on the OSGeoLive 12.0 VM** [see here]
     * **Setup MapMint and ZOO-Project using Docker** [see here](https://github.com/AniketDGiri/mapmint/wiki/Setup-ZOO-Project-and-MapMint-Using-Docker)
-* **Code-base Understanding:** Created documentation from the understanding of the code.
+* **Code-base Understanding:** Created documentation from the understanding of the code.[see here](https://github.com/AniketDGiri/mapmint/wiki/Code-Base-Knowledge)
 * **Integrating with MapMint:** Implemented a tab in the existing MapMint UI, allowing end-users to visualize the 3D Data. Also, Documented the changes required to add a tab to the existing MapMint UI.[Template file for Tab feature](https://gist.github.com/AniketDGiri/13b8e9576213aa25a3d4a2b60e024e10)
 
 * **Created UI Page:** Designed and developed [UI page](https://gist.github.com/AniketDGiri/3f87be93a705933c865b04f14230f695) for visualizing the 3D data by creating a template file visualize_bs using [Cheetah Templating system](https://pythonhosted.org/Cheetah/), [HTML](https://www.w3schools.com/html/), [CSS](https://www.w3schools.com/css/), [JS](https://www.w3schools.com/js/). 
@@ -80,13 +80,10 @@ A tutorial on the working of the Visualizing 3D data
 ### Link to Project's OSGeo Wiki-page: [Wiki-Page Link](https://wiki.osgeo.org/wiki/Implement_3D_scene_visualization_support_using_Potree_and_integrate_with_MapMint)
 
 ### Repositories worked on:
-#### [Final Repository](https://github.com/AdityaChondke/MapMint4ME)
+#### [ZOO-Project Repository](https://github.com/AniketDGiri/ZOO-Project)
+#### [MapMint Repository](https://github.com/AniketDGiri/mapmint/tree/gsoc_1)
 ### Other repositories
-* https://github.com/AdityaChondke/MapMint4ME_Test
-* https://github.com/AdityaChondke/MapMint4ME2
-* https://github.com/AdityaChondke/MapMint4ME3
-* https://github.com/AdityaChondke/cloud_anchor_java
-* https://github.com/AdityaChondke/ar-drawing-java
+
 
 ### Other Important Links:
 
