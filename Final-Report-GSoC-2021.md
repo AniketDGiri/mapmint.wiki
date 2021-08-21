@@ -73,13 +73,13 @@ There are endless possibilities for what we can do with visualizing the 3D data.
 A **[tutorial](https://drive.google.com/file/d/14d0ZT3ihec9gFu7Tg5I2Pfsx8J6eH3HY/view?usp=sharing)** on the working of the Visualizing 3D data <br>
 
 
-### Link to official Repository: 
+#### Link to official Repository: 
 **[MapMint](https://github.com/mapmint/mapmint)**
 <br>
 **[ZOO-Project](https://github.com/mapmint/mapmint)**
 
-### Link to Project's OSGeo Wiki-page: [Wiki-Page Link](https://wiki.osgeo.org/wiki/Implement_3D_scene_visualization_support_using_Potree_and_integrate_with_MapMint)
-### Repositories worked on:
+#### Link to Project's OSGeo Wiki-page: [Wiki-Page Link](https://wiki.osgeo.org/wiki/Implement_3D_scene_visualization_support_using_Potree_and_integrate_with_MapMint)
+#### Repositories worked on:
 **[ZOO-Project Repository](https://github.com/AniketDGiri/ZOO-Project)**<br>
 **[MapMint Repository](https://github.com/AniketDGiri/mapmint/tree/gsoc_1)**
 
