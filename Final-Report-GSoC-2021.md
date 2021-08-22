@@ -11,10 +11,10 @@
 
 * Author   - [Aniket Giri](https://wiki.osgeo.org/wiki/User:AniketGiri)
 * Mentor 1 - [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay)
-* Mentor 2 - [Rajat Shinde](https://wiki.osgeo.org/wiki/User:Djay)
+* Mentor 2 - [Rajat Shinde](https://wiki.osgeo.org/wiki/User:RajatShinde)
 * Mentor 3 - [Venkatesh Raghavan](https://wiki.osgeo.org/wiki/User:Venka)
 * Mentor 4 - [Sittichai choosumrong](https://wiki.osgeo.org/wiki/Sittichai_choosumrong)
-* Mentor 5 - [Samuel Souk aloun]()
+* Mentor 5 - [Samuel Souk aloun](https://github.com/samsouk)
 * Organization - [OSGeo](http://www.osgeo.org/), [MapMint](http://mapmint.com/)
 * Developer Community - [The ZOO Project](http://www.zoo-project.org/)
 
