@@ -42,5 +42,6 @@ sed "s:mm/::g" -i /var/www/html/ui/.htaccess
 
 In your favorite browser go to http://localhost/ui/Dashboard_bs
 <br>
+<br>
 <img src="https://github.com/AniketDGiri/mapmint/blob/gsoc_1/images/localhost.PNG">
 
