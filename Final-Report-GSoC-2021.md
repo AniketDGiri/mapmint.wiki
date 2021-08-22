@@ -2,10 +2,9 @@
 
 <p align="left">
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/mapmint.webp" width="80" height="80" >
-<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/plus.png" width="80" height="80">
-<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/cloudanchor.png" width="90" height="90">
-<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/ardraw.png" width="90" height="90">
-<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/ruler.png" width="75" height="75">
+<img src="https://github.com/AniketDGiri/mapmint/blob/gsoc_1/images/cesium_logo.png" width="100" height="80">
+<img src="https://github.com/AniketDGiri/mapmint/blob/gsoc_1/images/data_visualize.jpg" width="90" height="90">
+<img src="https://github.com/AniketDGiri/mapmint/blob/gsoc_1/images/zoo-project.jfif" width="90" height="90">
 </p>
 
 ## Google Summer of Code 2021
@@ -29,7 +28,7 @@ The application allows the user to compose and store maps as the project (map fi
 
 
 ### Motivation: 
-The project focuses on **Implement 3D scene visualization support using Potree and integrate with MapMint**. The motivation for the project was to allow viewing data in three dimensions that give users a new persprective. since 3D viewing can provide insights that would not be readily possible from the same data's georeferenced map. For example, instead of inferring a valley's presence from the configuration of contour lines, users can see the valley and perceive the difference in height between the valley floor and a ridge.
+The project focuses on **Implement 3D scene visualization support using Potree and integrate with MapMint**. The motivation for the project was to allow viewing data in three dimensions that give users a new perspective. since 3D viewing can provide insights that would not be readily possible from the same data's georeferenced map. For example, instead of inferring a valley's presence from the configuration of contour lines, users can see the valley and perceive the difference in height between the valley floor and a ridge.
 
 
 
@@ -53,7 +52,8 @@ MapMint can process the georeferenced image, but no feature is provided to the u
 * **Integrating with MapMint:** Implemented a tab in the existing MapMint UI, allowing end-users to visualize the 3D Data. Also, Documented the changes required to add a tab to the existing MapMint UI.[Template file for Tab feature](https://gist.github.com/AniketDGiri/13b8e9576213aa25a3d4a2b60e024e10)
 
 * **Created UI Page:** Designed and developed [UI page](https://gist.github.com/AniketDGiri/3f87be93a705933c865b04f14230f695) for visualizing the 3D data by creating a template file visualize_bs using [Cheetah Templating system](https://pythonhosted.org/Cheetah/), [HTML](https://www.w3schools.com/html/), [CSS](https://www.w3schools.com/css/), [JS](https://www.w3schools.com/js/). 
-
+    * [Visualization UI Page](https://github.com/AniketDGiri/mapmint/blob/gsoc_1/images/UI_Page.PNG)
+    * [Visualization 3D data](https://github.com/AniketDGiri/mapmint/blob/gsoc_1/images/data_visualize.jpg)
 * **Changes in default.conf file:** Earlier apache server was not configured for running the python files, made necessary changes in the apache configuration file (default. conf) present in the docker folder and added it as a volume to reflect the changes in the apache configuration file. [see here](https://github.com/AniketDGiri/mapmint/wiki/Defalut.conf-changes)
 
 * **Upload Script:** Created a [python script](https://gist.github.com/AniketDGiri/eeffc5a49f55f93472920862df9bfcd9) for uploading the 3D data that will get triggered from the UI design.
