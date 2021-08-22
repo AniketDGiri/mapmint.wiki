@@ -46,7 +46,7 @@ MapMint can process the georeferenced image, but no feature is provided to the u
 ### Updates in MapMint during GSoC 2021:
 
 * **Ways to setup MapMint, locally on the system:** Created documentation (with changes) that provides installation and configuration steps required to set up MapMint on the system. It will be helpful for future contributors who want to contribute to the MapMint application and helping them set up the environment.
-    * **Installing MapMint on the OSGeoLive 12.0 VM** [see here]
+    * **Installing MapMint on the OSGeoLive 12.0 VM** [see here](https://github.com/AniketDGiri/mapmint/wiki/Installing-MapMint-on-the-OSGeoLive-13.0-VM)
     * **Setup MapMint and ZOO-Project using Docker** [see here](https://github.com/AniketDGiri/mapmint/wiki/Setup-ZOO-Project-and-MapMint-Using-Docker)
 * **Code-base Understanding:** Created documentation from the understanding of the code.[see here](https://github.com/AniketDGiri/mapmint/wiki/Code-Base-Knowledge)
 * **Integrating with MapMint:** Implemented a tab in the existing MapMint UI, allowing end-users to visualize the 3D Data. Also, Documented the changes required to add a tab to the existing MapMint UI [Template file](https://gist.github.com/AniketDGiri/13b8e9576213aa25a3d4a2b60e024e10) for Tab feature
