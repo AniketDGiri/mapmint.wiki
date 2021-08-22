@@ -56,7 +56,7 @@ MapMint can process the georeferenced image, but no feature is provided to the u
     * [Visualization 3D data](https://github.com/AniketDGiri/mapmint/blob/gsoc_1/images/data_visualize.jpg)
 * **Changes in default.conf file:** Earlier apache server was not configured for running the python files, made necessary changes in the apache configuration file (default. conf) present in the docker folder and added it as a volume to reflect the changes in the apache configuration file. [see here](https://github.com/AniketDGiri/mapmint/wiki/Defalut.conf-changes)
 
-* **Upload Script:** Created a [python script](https://gist.github.com/AniketDGiri/eeffc5a49f55f93472920862df9bfcd9) for uploading the 3D data that will get triggered from the UI design.
+* **Upload File Service:** Created a [python service](https://gist.github.com/AniketDGiri/eeffc5a49f55f93472920862df9bfcd9) for uploading the 3D data that will get triggered from the UI design.
 
 * **Visualization script:** Created a [visualization script](https://gist.github.com/AniketDGiri/d7a1a4b75c153d1850a696b47963c6b2) using an open-source Javascript engine called CesiumJS API, providing a CesiumJS client for visualizing the 3D data on the web.
 
