@@ -1,4 +1,4 @@
-# How I setup MapMint with Docker With MapMint and ZOO-Project:
+# How I setup MapMint Dashboard with Docker With MapMint and ZOO-Project:
 
 ## Work Environment:
 - [x] **OS: Windows 10, WSL2[ (Installation Guide)](https://docs.microsoft.com/en-us/windows/wsl/install-win10)**
