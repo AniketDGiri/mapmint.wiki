@@ -41,3 +41,5 @@ sed "s:mm/::g" -i /var/www/html/ui/.htaccess
 ## Congrats :smile: you have successfully setup Mapmint and ZOO-Project Environment: 
 
 In your favorite browser go to http://localhost/ui/Dashboard_bs
+
+
