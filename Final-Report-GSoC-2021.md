@@ -49,7 +49,7 @@ MapMint can process the georeferenced image, but no feature is provided to the u
     * **Installing MapMint on the OSGeoLive 12.0 VM** [see here]
     * **Setup MapMint and ZOO-Project using Docker** [see here](https://github.com/AniketDGiri/mapmint/wiki/Setup-ZOO-Project-and-MapMint-Using-Docker)
 * **Code-base Understanding:** Created documentation from the understanding of the code.[see here](https://github.com/AniketDGiri/mapmint/wiki/Code-Base-Knowledge)
-* **Integrating with MapMint:** Implemented a tab in the existing MapMint UI, allowing end-users to visualize the 3D Data. Also, Documented the changes required to add a tab to the existing MapMint UI.[Template file for Tab feature](https://gist.github.com/AniketDGiri/13b8e9576213aa25a3d4a2b60e024e10)
+* **Integrating with MapMint:** Implemented a tab in the existing MapMint UI, allowing end-users to visualize the 3D Data. Also, Documented the changes required to add a tab to the existing MapMint UI [Template file](https://gist.github.com/AniketDGiri/13b8e9576213aa25a3d4a2b60e024e10) for Tab feature
 
 * **Created UI Page:** Designed and developed [UI page](https://gist.github.com/AniketDGiri/3f87be93a705933c865b04f14230f695) for visualizing the 3D data by creating a template file visualize_bs using [Cheetah Templating system](https://pythonhosted.org/Cheetah/), [HTML](https://www.w3schools.com/html/), [CSS](https://www.w3schools.com/css/), [JS](https://www.w3schools.com/js/). 
     * [Visualization UI Page](https://github.com/AniketDGiri/mapmint/blob/gsoc_1/images/UI_Page.PNG)
