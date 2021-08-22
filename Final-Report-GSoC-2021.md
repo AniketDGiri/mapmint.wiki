@@ -83,5 +83,5 @@ A **[tutorial](https://drive.google.com/file/d/14d0ZT3ihec9gFu7Tg5I2Pfsx8J6eH3HY
 **[ZOO-Project Repository](https://github.com/AniketDGiri/ZOO-Project)**<br>
 **[MapMint Repository](https://github.com/AniketDGiri/mapmint/tree/gsoc_1)**
 
-#### [GitHub Wiki page](https://github.com/AniketDGiri/mapmint/wiki/)
+#### [GitHub Wiki page](https://github.com/AniketDGiri/mapmint/wiki/Final-Report-GSoC-2021)
 
