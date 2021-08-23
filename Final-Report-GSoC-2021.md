@@ -70,7 +70,7 @@ MapMint can process the georeferenced image, but no feature is provided to the u
 There are endless possibilities for what we can do with visualizing the 3D data. Adding more support based on the requirements can improve the task of user interaction with the 3D Data.  Presently, I have implemented the visualization support, but functionalities such as styling and Filtering 3D Tiles will allow users to highlight essential features from their dataset, provide a better perspective, and understand the data better.
 
 ### Working and Example: 
-A **[tutorial](https://drive.google.com/file/d/1JbZHzT66w6V5shBvji3T1bspXsnNkPX0/view?usp=sharing)** on the working of the Visualizing 3D data <br>
+A **[tutorial](https://drive.google.com/file/d/1SLbLnV96WdoOYU0ZeH5NdXBAEc2dEnYB/view?usp=sharing)** on the working of the Visualizing 3D data <br>
 
 
 #### Link to official Repository: 
